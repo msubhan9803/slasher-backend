@@ -28,17 +28,14 @@ lerna-debug.log*
 *.sublime-workspace
 
 # IDE - VSCode
-.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
 !.vscode/extensions.json
 
 # VS Code
-.vscode/
 
 # Ignore all env files other than .env.template and .env.deploy/
-.env*
 !.env.*.template
 !.env.deploy/
 
@@ -58,3 +55,4 @@ lerna-debug.log*
 .terraform/
 .terraform/**
 .terraform.lock.hcl
+config.bat
