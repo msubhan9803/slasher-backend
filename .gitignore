@@ -16,7 +16,6 @@
 
 # misc
 .DS_Store
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -29,7 +28,6 @@ yarn-error.log*
 /playwright/.cache/
 
 # VS Code
-.vscode/
 storybook-static
 
 # Playwright saved browser state
@@ -60,7 +58,6 @@ android-template/app/app.iml
 .gradle/
 .settings/
 .project
-.env
 
 # Capacitor
 .env.capacitor.local-network-ip
@@ -75,3 +72,4 @@ Carthage
 
 # Builds
 android/app/release
+config.bat
